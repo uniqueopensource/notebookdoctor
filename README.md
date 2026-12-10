@@ -81,3 +81,7 @@ Install the wheel where the VS Code process can find the `nbdoc` command. Launch
 Run `python -m unittest discover -s tests -v` from the project root. The two notebooks under `examples/` provide a passing execution case and a reproducible diagnostic case. The Apache 2.0 license is included in LICENSE.
 
 Terminal reports use red for errors, amber for warnings and cyan for information. Every finding also has a text label. Redirected output stays plain. Set NO_COLOR to disable terminal color.
+
+## Related tools
+
+Moving the same notebook between platforms? Use [EnvBridge](https://github.com/Unique50101/envbridge) to write a separate converted copy. If the real problem is an old package or runtime version, [Depyore](https://github.com/Unique50101/depyore) can help reconstruct the environment.
