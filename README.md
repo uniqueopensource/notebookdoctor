@@ -1,10 +1,10 @@
 # Notebook Doctor
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Unique50101/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_notebook-007ACC)](https://vscode.dev/github/Unique50101/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) [![Jupyter notebook](https://img.shields.io/badge/Jupyter-View_notebook-F37626)](https://github.com/Unique50101/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_notebook-007ACC)](https://vscode.dev/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) [![Jupyter notebook](https://img.shields.io/badge/Jupyter-View_notebook-F37626)](https://github.com/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
 
 Find out why a Python notebook that worked for its author fails on your machine. Notebook Doctor reads a saved notebook and points to the cells worth fixing first. The checker runs locally with Python 3.10+ and the standard library. It needs no account or AI key.
 
-![Sample scan showing a score of 70 and three findings in cells 1, 3 and 4](https://raw.githubusercontent.com/Unique50101/notebookdoctor/main/docs/report.svg)
+![Sample scan showing a score of 70 and three findings in cells 1, 3 and 4](https://raw.githubusercontent.com/uniqueopensource/notebookdoctor/main/docs/report.svg)
 
 ## Try it in one minute
 
@@ -65,7 +65,7 @@ The included workflow tests this repository and checks its healthy example. To t
 ```yaml
 steps:
   - uses: actions/checkout@v4
-  - uses: Unique50101/notebookdoctor@v0.1.0
+  - uses: uniqueopensource/notebookdoctor@v0.1.0
     with:
       notebook: notebooks/model.ipynb
 ```
@@ -84,4 +84,4 @@ Terminal reports use red for errors, amber for warnings and cyan for information
 
 ## Related tools
 
-Moving the same notebook between platforms? Use [EnvBridge](https://github.com/Unique50101/envbridge) to write a separate converted copy. If the real problem is an old package or runtime version, [Depyore](https://github.com/Unique50101/depyore) can help reconstruct the environment.
+Moving the same notebook between platforms? Use [EnvBridge](https://github.com/uniqueopensource/envbridge) to write a separate converted copy. If the real problem is an old package or runtime version, [Depyore](https://github.com/uniqueopensource/depyore) can help reconstruct the environment.

@@ -19,5 +19,5 @@ packages = ["nbdoc"]
 
 [project.urls]
 Homepage = "https://uniqueoss.com"
-Repository = "https://github.com/Unique50101/notebookdoctor"
-Issues = "https://github.com/Unique50101/notebookdoctor/issues"
+Repository = "https://github.com/uniqueopensource/notebookdoctor"
+Issues = "https://github.com/uniqueopensource/notebookdoctor/issues"
