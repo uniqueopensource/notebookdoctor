@@ -1,6 +1,6 @@
 # Notebook Doctor
 
-[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/uniqueopensource/notebookdoctor/pkgs/container/notebookdoctor) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_notebook-007ACC)](https://vscode.dev/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) [![Jupyter notebook](https://img.shields.io/badge/Jupyter-View_notebook-F37626)](https://github.com/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
+[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/notebookdoctor?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/notebookdoctor) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_notebook-007ACC)](https://vscode.dev/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) [![Jupyter notebook](https://img.shields.io/badge/Jupyter-View_notebook-F37626)](https://github.com/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
 
 Find out why a Python notebook that worked for its author fails on your machine. Notebook Doctor reads a saved notebook and points to the cells worth fixing first. The checker runs locally with Python 3.10+ and the standard library. It needs no account or AI key.
 
@@ -23,7 +23,7 @@ Use `python -m nbdoc` if the shell cannot find `nbdoc`. The longer `notebookdoct
 No Python needed. From the folder with your notebook:
 
 ```sh
-docker run --rm -v "${PWD}:/work" ghcr.io/uniqueopensource/notebookdoctor:0.1.0 check model.ipynb
+docker run --rm -v "${PWD}:/work" uniqueoss/notebookdoctor:0.1.0 check model.ipynb
 ```
 
 The command is the same in Bash, zsh and PowerShell. The dependency check looks inside the container, so it can list packages that you do have installed on your computer.
