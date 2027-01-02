@@ -1,6 +1,49 @@
-# Notebook Doctor
+<div align="center">
 
-[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/notebookdoctor?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/notebookdoctor) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_notebook-007ACC)](https://vscode.dev/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) [![Jupyter notebook](https://img.shields.io/badge/Jupyter-View_notebook-F37626)](https://github.com/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
+<h1>Notebook Doctor</h1>
+
+**Find out why a Python notebook fails on your machine.**
+
+It points to the cells worth fixing first. No account or AI key.
+
+[Website](https://uniqueoss.com) · [Releases](https://github.com/uniqueopensource/notebookdoctor/releases) · [Issues](https://github.com/uniqueopensource/notebookdoctor/issues)
+
+[![Tests](https://github.com/uniqueopensource/notebookdoctor/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/uniqueopensource/notebookdoctor/actions/workflows/test.yml)
+[![PyPI version](https://img.shields.io/pypi/v/notebookdoctor?logo=pypi&logoColor=white&label=PyPI&color=3775A9)](https://pypi.org/project/notebookdoctor/)
+[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/notebookdoctor?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/notebookdoctor)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
+[![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_notebook-007ACC)](https://vscode.dev/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
+[![Jupyter notebook](https://img.shields.io/badge/Jupyter-View_notebook-F37626)](https://github.com/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/notebookdoctor?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/notebookdoctor/stargazers)
+[![License](https://img.shields.io/badge/license-Apache%202.0-2EA44F)](LICENSE)
+
+</div>
+
+**Windows (PowerShell)**
+
+```powershell
+irm https://raw.githubusercontent.com/uniqueopensource/notebookdoctor/main/install.ps1 | iex
+```
+
+**Windows (Command Prompt)**
+
+```bat
+powershell -ExecutionPolicy ByPass -c "irm https://raw.githubusercontent.com/uniqueopensource/notebookdoctor/main/install.ps1 | iex"
+```
+
+**macOS and Linux (Terminal)**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/uniqueopensource/notebookdoctor/main/install.sh | sh
+```
+
+Works on a computer without Node.js or Python. Everything it needs comes along. Run it again any time to update.
+
+Then run it. If the command is not found, open a new terminal window first.
+
+```sh
+nbdoc check notebook.ipynb
+```
 
 Find out why a Python notebook that worked for its author fails on your machine. Notebook Doctor reads a saved notebook and points to the cells worth fixing first. The checker runs locally with Python 3.10+ and the standard library. It needs no account or AI key.
 
