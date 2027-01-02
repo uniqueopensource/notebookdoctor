@@ -14,7 +14,6 @@ It points to the cells worth fixing first. No account or AI key.
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
 [![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_notebook-007ACC)](https://vscode.dev/github/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
 [![Jupyter notebook](https://img.shields.io/badge/Jupyter-View_notebook-F37626)](https://github.com/uniqueopensource/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb)
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/notebookdoctor?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/notebookdoctor/stargazers)
 [![License](https://img.shields.io/badge/license-Apache%202.0-2EA44F)](LICENSE)
 
 </div>
